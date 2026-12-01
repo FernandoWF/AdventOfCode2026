@@ -1,14 +1,22 @@
 ﻿namespace Solutions.Day01;
 
-internal sealed class Solution : ISolution<Solution, string, string>
+internal sealed class Solution : ISolution<Solution, int, int>
 {
-    public static string RunPart1(Input input)
+    public static int RunPart1(Input input)
     {
-        return "";
+        return input.Lines
+            .CountBy(int.Parse)
+            .OrderByDescending(pair => pair.Value)
+            .Take(3)
+            .Aggregate(seed: 1, (total, grouping) => total * grouping.Key);
     }
 
-    public static string RunPart2(Input input)
+    public static int RunPart2(Input input)
     {
-        return "";
+        return input.Lines
+            .CountBy(int.Parse)
+            .OrderBy(pair => pair.Value)
+            .Take(3)
+            .Aggregate(seed: 1, (total, grouping) => total * grouping.Key);
     }
 }
