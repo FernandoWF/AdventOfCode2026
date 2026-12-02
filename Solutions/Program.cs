@@ -26,4 +26,4 @@ static async Task RunSolution<TSolution>() where TSolution : ISolution
     Console.WriteLine($"Elapsed time: {stopwatch.Elapsed}");
 }
 
-await RunSolution<Solutions.Day01.Solution>();
+await RunSolution<Solutions.Day02.Solution>();
