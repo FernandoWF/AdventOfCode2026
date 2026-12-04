@@ -1,23 +1,40 @@
-﻿using Solutions;
-using Solutions.Day04;
+﻿using Solutions.Day04;
 
 namespace Tests;
 
 public class Day04SolutionTests
 {
-    private static readonly Input ExampleInput = new("""
-
-        """);
-
     [Fact]
     public void RunPart1_ExampleInput_ReturnsCorrectOutput()
     {
-        Assert.Equal("", Solution.RunPart1(ExampleInput));
+        Assert.Equal(16, Solution.RunPart1(new("""
+        rgbrgbrgbr
+        ?rv
+        o??v???y
+        ??bg?v??
+        ??b?????
+        ???
+        """)));
     }
 
     [Fact]
     public void RunPart2_ExampleInput_ReturnsCorrectOutput()
     {
-        Assert.Equal("", Solution.RunPart2(ExampleInput));
+        Assert.Equal(16, Solution.RunPart2(new("""
+        rro??
+        ?g
+        ?g???
+        ??r?????
+        ??g?
+        ??
+        yy?v?o
+        ???v
+        b?g??
+        ?y??v?or
+        ????r?o
+        ??
+        ?????
+        ?r??v?r
+        """)));
     }
 }
